@@ -17,4 +17,4 @@ Sistematizar los procedimientos de análisis estadístico para facilitar la inte
 5. Visualización de resultados.
 6. Interpretación y conclusiones.
 7. ## Estado del proyecto
-8. En desarrollo.
+En desarrollo.
