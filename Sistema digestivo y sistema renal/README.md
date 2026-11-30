@@ -1,4 +1,4 @@
-# INTRODUCCIÓN A LA FISIOLOGÍA DEL SISTEMA DIGESTIVO Y RENAL
+# INTRODUCCIÓN A LA FISIOLOGÍA DE LA DIGESTIÓN, ABSORCIÓN Y EXCRECIÓN
 La fisiología del sistema digestivo y renal es una rama de la fisiología humana que estudia el funcionamiento de los órganos encargados de procesar los alimentos, absorber los nutrientes, eliminar los desechos metabólicos y mantener el equilibrio interno del organismo. Ambos sistemas cumplen funciones esenciales para garantizar el adecuado funcionamiento de las células y conservar la homeostasis.
 
 El sistema digestivo está conformado por el tubo digestivo y las glándulas anexas, como las glándulas salivales, el hígado y el páncreas. Su función principal es transformar los alimentos en sustancias más simples que puedan ser absorbidas y utilizadas por el organismo. Este proceso comprende diferentes etapas, como la ingestión, digestión mecánica y química, absorción de nutrientes y eliminación de residuos mediante la defecación. Además, participa en la obtención de energía y de los componentes necesarios para el crecimiento, mantenimiento y reparación de los tejidos.
