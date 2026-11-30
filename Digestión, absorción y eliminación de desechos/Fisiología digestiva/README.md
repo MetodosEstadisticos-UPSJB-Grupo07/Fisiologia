@@ -37,4 +37,32 @@ El sistema digestivo produce diferentes sustancias que facilitan la descomposici
 - **Saliva:** humedece los alimentos e inicia la digestión de los carbohidratos.
 - **Jugo gástrico:** contiene ácido clorhídrico y enzimas que participan en la digestión de proteínas.
 - **Bilis:** facilita la digestión y absorción de las grasas.
-- **J
+- **Jugo pancreático:** contiene enzimas que participan en la digestión de carbohidratos, proteínas y grasas.
+- **Jugo intestinal:** contribuye a completar la digestión de los nutrientes.
+
+### 4. Absorción de nutrientes
+
+La mayor parte de la absorción ocurre en el intestino delgado. Los nutrientes atraviesan la pared intestinal y pasan a la sangre o a la linfa para ser transportados hacia las células del organismo.
+
+En el intestino grueso se absorben principalmente agua y electrolitos, además de participar en la formación de las heces.
+
+## Regulación del sistema digestivo
+
+El funcionamiento del sistema digestivo está controlado por mecanismos nerviosos y hormonales.
+
+Entre las principales hormonas digestivas se encuentran:
+
+- **Gastrina:** estimula la secreción de ácido gástrico.
+- **Secretina:** estimula la liberación de bicarbonato pancreático.
+- **Colecistoquinina (CCK):** favorece la liberación de enzimas pancreáticas y la contracción de la vesícula biliar.
+- **GIP:** participa en la regulación de la secreción de insulina después de la ingesta de alimentos.
+
+El sistema nervioso entérico también regula la motilidad y las secreciones gastrointestinales.
+
+## Importancia de la fisiología digestiva
+
+La fisiología digestiva es fundamental porque permite que el organismo aproveche los nutrientes de los alimentos, obtenga energía y mantenga sus funciones vitales. Además, contribuye al equilibrio de líquidos y electrolitos y participa en la protección del organismo mediante mecanismos de defensa intestinal.
+
+## Conclusión
+
+El sistema digestivo realiza procesos esenciales para la nutrición y el mantenimiento de la salud. La digestión, motilidad, secreción y absorción trabajan de manera coordinada para proporcionar al organismo los nutrientes necesarios para su correcto funcionamiento.
