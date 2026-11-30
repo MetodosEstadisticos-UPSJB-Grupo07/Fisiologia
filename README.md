@@ -25,10 +25,8 @@ Promover el aprendizaje colaborativo y fortalecer los conocimientos sobre el fun
 
 - Fisiología celular
 - Sistema nervioso
-- Sistema cardiovascular
-- Sistema respiratorio
-- Sistema digestivo
-- Sistema renal
+- Sistema cardiovascular y sistema respiratorio
+- Sistema digestivo y sistema renal
 - Sistema endocrino
 
 ## Trabajo colaborativo
