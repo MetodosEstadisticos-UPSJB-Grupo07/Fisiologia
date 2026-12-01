@@ -1,6 +1,16 @@
 
 # REPOSITORIO DE FISIOLOGÍA - PC4 - LRPD
 
+**Curso:** SISTEMATIZACIÓN Y MÉTODOS ESTADÍSTICOS
+
+## Integrantes
+
+1) MARIEL SUEMY PEREZ TORRES
+2) ALEJANDRA CARMELA ATALA AUSEJO
+3) RODRIGO SEBASTIAN MARTINEZ ÑAÑEZ
+4) ALESSANDRA SAMARA ESPINAL GALLEGOS
+5) RODRIGO ZORRILLA LA TORRE
+
 ## Descripción
 
 La **Medicina Humana** es una disciplina científica dedicada al estudio integral del ser humano, cuyo propósito fundamental es preservar la salud, prevenir enfermedades, establecer diagnósticos, proporcionar tratamientos y contribuir a la recuperación de los pacientes. A través de sus diferentes especialidades y áreas de conocimiento, permite comprender el funcionamiento del organismo, identificar alteraciones fisiológicas y patológicas, y desarrollar estrategias orientadas a mejorar la calidad de vida de las personas. Su importancia radica no solamente en la atención de las enfermedades, sino también en la promoción de hábitos saludables, la prevención de factores de riesgo y el fortalecimiento de la salud individual y colectiva.
@@ -48,18 +58,9 @@ Finalmente, este repositorio pretende convertirse en un espacio de aprendizaje y
 
 **Repositorio dedicado al aprendizaje, la investigación y el conocimiento en Medicina Humana.**
 
-## Integrantes
-
-1) MARIEL SUEMY PEREZ TORRES
-2) ALEJANDRA CARMELA ATALA AUSEJO
-3) RODRIGO SEBASTIAN MARTINEZ ÑAÑEZ
-4) ALESSANDRA SAMARA ESPINAL GALLEGOS
-5) RODRIGO ZORRILLA LA TORRE
-
 
 ## Trabajo colaborativo
 
 Este repositorio ha sido creado con fines académicos para compartir información, desarrollar actividades y fomentar el trabajo en equipo.
 
 ---
-**Curso:** SISTEMATIZACIÓN Y MÉTODOS ESTADÍSTICOS
